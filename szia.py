@@ -1,1 +1,1 @@
-print('Ez a második nap a GitHub-on.')
+print('Ez a harmadik nap a GitHub-on.')
